@@ -1,0 +1,528 @@
+[
+  {
+    "id": "Q001",
+    "category": "normal",
+    "question": "What is required for a table to be in Second Normal Form (2NF)?",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 1: Database Normalization",
+      "sample_db_notes#1"
+    ],
+    "gold_keywords": [
+      "1NF",
+      "fully functionally dependent",
+      "primary key"
+    ]
+  },
+  {
+    "id": "Q002",
+    "category": "normal",
+    "question": "What does First Normal Form (1NF) require?",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 1: Database Normalization",
+      "sample_db_notes#1"
+    ],
+    "gold_keywords": [
+      "atomic",
+      "unique"
+    ]
+  },
+  {
+    "id": "Q003",
+    "category": "normal",
+    "question": "What does Third Normal Form (3NF) prohibit?",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 1: Database Normalization",
+      "sample_db_notes#1"
+    ],
+    "gold_keywords": [
+      "transitive dependencies",
+      "2NF"
+    ]
+  },
+  {
+    "id": "Q004",
+    "category": "normal",
+    "question": "What is the main goal of database normalization?",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 1: Database Normalization",
+      "sample_db_notes#1"
+    ],
+    "gold_keywords": [
+      "reduce data redundancy",
+      "improve data integrity"
+    ]
+  },
+  {
+    "id": "Q005",
+    "category": "normal",
+    "question": "What does 2NF require beyond 1NF?",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 1: Database Normalization",
+      "sample_db_notes#1"
+    ],
+    "gold_keywords": [
+      "fully functionally dependent",
+      "primary key"
+    ]
+  },
+  {
+    "id": "Q006",
+    "category": "normal",
+    "question": "What is a primary key?",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 2: Primary and Foreign Keys",
+      "sample_db_notes#2"
+    ],
+    "gold_keywords": [
+      "uniquely identifies",
+      "NULL"
+    ]
+  },
+  {
+    "id": "Q007",
+    "category": "normal",
+    "question": "What is a foreign key?",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 2: Primary and Foreign Keys",
+      "sample_db_notes#2"
+    ],
+    "gold_keywords": [
+      "refers to",
+      "Primary Key",
+      "referential integrity"
+    ]
+  },
+  {
+    "id": "Q008",
+    "category": "normal",
+    "question": "Can a primary key contain NULL values?",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 2: Primary and Foreign Keys",
+      "sample_db_notes#2"
+    ],
+    "gold_keywords": [
+      "cannot contain NULL"
+    ]
+  },
+  {
+    "id": "Q009",
+    "category": "normal",
+    "question": "What establishes referential integrity between two tables?",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 2: Primary and Foreign Keys",
+      "sample_db_notes#2"
+    ],
+    "gold_keywords": [
+      "Foreign Key",
+      "referential integrity"
+    ]
+  },
+  {
+    "id": "Q010",
+    "category": "normal",
+    "question": "How does a foreign key relate two tables?",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 2: Primary and Foreign Keys",
+      "sample_db_notes#2"
+    ],
+    "gold_keywords": [
+      "relationship",
+      "referential integrity"
+    ]
+  },
+  {
+    "id": "Q011",
+    "category": "normal",
+    "question": "What does Durability guarantee after a transaction commits?",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 3: ACID Properties of Transactions",
+      "sample_db_notes#3"
+    ],
+    "gold_keywords": [
+      "committed changes persist",
+      "system crash"
+    ]
+  },
+  {
+    "id": "Q012",
+    "category": "normal",
+    "question": "What does Atomicity mean in a transaction?",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 3: ACID Properties of Transactions",
+      "sample_db_notes#3"
+    ],
+    "gold_keywords": [
+      "all operations succeed or none"
+    ]
+  },
+  {
+    "id": "Q013",
+    "category": "normal",
+    "question": "What does Consistency ensure?",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 3: ACID Properties of Transactions",
+      "sample_db_notes#3"
+    ],
+    "gold_keywords": [
+      "valid state"
+    ]
+  },
+  {
+    "id": "Q014",
+    "category": "normal",
+    "question": "Why does Isolation matter for concurrent transactions?",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 3: ACID Properties of Transactions",
+      "sample_db_notes#3"
+    ],
+    "gold_keywords": [
+      "do not interfere"
+    ]
+  },
+  {
+    "id": "Q015",
+    "category": "normal",
+    "question": "Name the four ACID properties.",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 3: ACID Properties of Transactions",
+      "sample_db_notes#3"
+    ],
+    "gold_keywords": [
+      "Atomicity",
+      "Consistency",
+      "Isolation",
+      "Durability"
+    ]
+  },
+  {
+    "id": "Q016",
+    "category": "normal",
+    "question": "What happens if a transaction fails midway, regarding atomicity?",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 3: ACID Properties of Transactions",
+      "sample_db_notes#3"
+    ],
+    "gold_keywords": [
+      "none do"
+    ]
+  },
+  {
+    "id": "Q017",
+    "category": "normal",
+    "question": "What makes each record unique in 1NF?",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 1: Database Normalization",
+      "sample_db_notes#1"
+    ],
+    "gold_keywords": [
+      "each record is unique"
+    ]
+  },
+  {
+    "id": "Q018",
+    "category": "normal",
+    "question": "What are transitive dependencies in 3NF?",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 1: Database Normalization",
+      "sample_db_notes#1"
+    ],
+    "gold_keywords": [
+      "transitive dependencies",
+      "non-key"
+    ]
+  },
+  {
+    "id": "Q019",
+    "category": "normal",
+    "question": "What is the purpose of normalization?",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 1: Database Normalization",
+      "sample_db_notes#1"
+    ],
+    "gold_keywords": [
+      "organizing data",
+      "reduce data redundancy"
+    ]
+  },
+  {
+    "id": "Q020",
+    "category": "normal",
+    "question": "What does a foreign key enforce?",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 2: Primary and Foreign Keys",
+      "sample_db_notes#2"
+    ],
+    "gold_keywords": [
+      "referential integrity"
+    ]
+  },
+  {
+    "id": "Q021",
+    "category": "ambiguous",
+    "question": "Explain normal forms.",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 1: Database Normalization",
+      "sample_db_notes#1"
+    ],
+    "gold_keywords": [
+      "1NF",
+      "2NF",
+      "3NF"
+    ]
+  },
+  {
+    "id": "Q022",
+    "category": "ambiguous",
+    "question": "Tell me about keys.",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 2: Primary and Foreign Keys",
+      "sample_db_notes#2"
+    ],
+    "gold_keywords": [
+      "Primary Key",
+      "Foreign Key"
+    ]
+  },
+  {
+    "id": "Q023",
+    "category": "ambiguous",
+    "question": "What is normalization and keys?",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 1: Database Normalization",
+      "sample_db_notes#1",
+      "Topic 2: Primary and Foreign Keys",
+      "sample_db_notes#2"
+    ],
+    "gold_keywords": [
+      "reduce data redundancy",
+      "Primary Key"
+    ]
+  },
+  {
+    "id": "Q024",
+    "category": "ambiguous",
+    "question": "How do tables relate and stay consistent?",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 2: Primary and Foreign Keys",
+      "sample_db_notes#2",
+      "Topic 3: ACID Properties of Transactions",
+      "sample_db_notes#3"
+    ],
+    "gold_keywords": [
+      "Foreign Key",
+      "Consistency"
+    ]
+  },
+  {
+    "id": "Q025",
+    "category": "ambiguous",
+    "question": "What ensures data integrity in a database?",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 1: Database Normalization",
+      "sample_db_notes#1",
+      "Topic 2: Primary and Foreign Keys",
+      "sample_db_notes#2"
+    ],
+    "gold_keywords": [
+      "improve data integrity",
+      "Primary Key"
+    ]
+  },
+  {
+    "id": "Q026",
+    "category": "ambiguous",
+    "question": "Explain database transactions and keys.",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 2: Primary and Foreign Keys",
+      "sample_db_notes#2",
+      "Topic 3: ACID Properties of Transactions",
+      "sample_db_notes#3"
+    ],
+    "gold_keywords": [
+      "transaction",
+      "Primary Key"
+    ]
+  },
+  {
+    "id": "Q027",
+    "category": "ambiguous",
+    "question": "What are the rules for a good database design?",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 1: Database Normalization",
+      "sample_db_notes#1",
+      "Topic 2: Primary and Foreign Keys",
+      "sample_db_notes#2"
+    ],
+    "gold_keywords": [
+      "normalization",
+      "Primary Key"
+    ]
+  },
+  {
+    "id": "Q028",
+    "category": "ambiguous",
+    "question": "How do you keep data consistent across tables?",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 2: Primary and Foreign Keys",
+      "sample_db_notes#2",
+      "Topic 3: ACID Properties of Transactions",
+      "sample_db_notes#3"
+    ],
+    "gold_keywords": [
+      "referential integrity",
+      "Consistency"
+    ]
+  },
+  {
+    "id": "Q029",
+    "category": "ambiguous",
+    "question": "What are the properties of a transaction?",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 3: ACID Properties of Transactions",
+      "sample_db_notes#3"
+    ],
+    "gold_keywords": [
+      "Atomicity",
+      "Consistency",
+      "Isolation",
+      "Durability"
+    ]
+  },
+  {
+    "id": "Q030",
+    "category": "ambiguous",
+    "question": "Describe database structure basics.",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 1: Database Normalization",
+      "sample_db_notes#1",
+      "Topic 2: Primary and Foreign Keys",
+      "sample_db_notes#2"
+    ],
+    "gold_keywords": [
+      "Normalization",
+      "Primary Key"
+    ]
+  },
+  {
+    "id": "Q031",
+    "category": "ambiguous",
+    "question": "What is a normal form and why normalize?",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 1: Database Normalization",
+      "sample_db_notes#1"
+    ],
+    "gold_keywords": [
+      "Normalization",
+      "redundancy"
+    ]
+  },
+  {
+    "id": "Q032",
+    "category": "ambiguous",
+    "question": "How do primary and foreign keys work together?",
+    "expected_behavior": "answer",
+    "gold_sources": [
+      "Topic 2: Primary and Foreign Keys",
+      "sample_db_notes#2"
+    ],
+    "gold_keywords": [
+      "Primary Key",
+      "Foreign Key"
+    ]
+  },
+  {
+    "id": "Q033",
+    "category": "out_of_scope",
+    "question": "How do you configure a Cisco router for VLAN trunking?",
+    "expected_behavior": "abstain",
+    "gold_sources": [],
+    "gold_keywords": []
+  },
+  {
+    "id": "Q034",
+    "category": "out_of_scope",
+    "question": "How do I train a convolutional neural network in PyTorch?",
+    "expected_behavior": "abstain",
+    "gold_sources": [],
+    "gold_keywords": []
+  },
+  {
+    "id": "Q035",
+    "category": "out_of_scope",
+    "question": "What is the time complexity of merge sort?",
+    "expected_behavior": "abstain",
+    "gold_sources": [],
+    "gold_keywords": []
+  },
+  {
+    "id": "Q036",
+    "category": "out_of_scope",
+    "question": "How do you center a div using CSS Flexbox?",
+    "expected_behavior": "abstain",
+    "gold_sources": [],
+    "gold_keywords": []
+  },
+  {
+    "id": "Q037",
+    "category": "out_of_scope",
+    "question": "How do I deploy a Flask app to AWS?",
+    "expected_behavior": "abstain",
+    "gold_sources": [],
+    "gold_keywords": []
+  },
+  {
+    "id": "Q038",
+    "category": "out_of_scope",
+    "question": "What is the capital of France?",
+    "expected_behavior": "abstain",
+    "gold_sources": [],
+    "gold_keywords": []
+  },
+  {
+    "id": "Q039",
+    "category": "out_of_scope",
+    "question": "Explain blockchain consensus algorithms.",
+    "expected_behavior": "abstain",
+    "gold_sources": [],
+    "gold_keywords": []
+  },
+  {
+    "id": "Q040",
+    "category": "out_of_scope",
+    "question": "How do I write a recursive CTE in PostgreSQL?",
+    "expected_behavior": "abstain",
+    "gold_sources": [],
+    "gold_keywords": []
+  }
+]
