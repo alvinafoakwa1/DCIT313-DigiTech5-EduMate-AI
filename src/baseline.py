@@ -91,6 +91,8 @@ def load_chunks(notes_dir: Path):
     for path in sorted(notes_dir.glob("**/*")):
         if path.suffix.lower() not in {".txt", ".md", ".pdf"}:
             continue
+        if path.name.lower().startswith("readme"):
+            continue
         heading, n = "", 0
         for para in re.split(r"\n\s*\n", read_text(path)):
             para = para.strip()
@@ -100,6 +102,9 @@ def load_chunks(notes_dir: Path):
             if len(lines) == 1 and is_heading(lines[0]):
                 heading = lines[0].lstrip("# ").strip()
                 continue
+            if len(lines) > 1 and is_heading(lines[0]):  # heading directly above its text
+                heading = lines[0].lstrip("# ").strip()
+                para = "\n".join(lines[1:]).strip()
             n += 1
             chunks.append({"id": f"{path.stem}#{n}", "file": path.name,
                            "heading": heading, "text": " ".join(para.split())})
@@ -199,6 +204,20 @@ def evaluate(queries, chunks, index):
     return rows
 
 
+def normalize_query(q: dict) -> dict:
+    """Accept the team's draft schema as well as the documented one.
+    query -> question; answer_with_citation -> answer; expected_topic -> gold_sources."""
+    q = dict(q)
+    q.setdefault("question", q.get("query", ""))
+    beh = q.get("expected_behavior", "answer")
+    q["expected_behavior"] = "abstain" if beh == "abstain" else "answer"
+    topic = q.get("expected_topic")
+    if "gold_sources" not in q:
+        q["gold_sources"] = [topic] if topic and topic != "NOT_IN_NOTES" else []
+    q.setdefault("gold_keywords", [])
+    return q
+
+
 def ratio(n, d):
     return round(n / d, 3) if d else None
 
@@ -213,7 +232,7 @@ def metrics(rows):
     out = {
         "n_queries": len(rows),
         "n_by_category": {c: sum(r["category"] == c for r in rows)
-                          for c in ("normal", "ambiguous", "out_of_scope")},
+                          for c in sorted({r["category"] for r in rows})},
         "grounded_accuracy": ratio(len(grounded), len(ans_exp)),
         "citation_support_rate": ratio(len(cited_ok), len(given)),
         "abstention_accuracy": ratio(sum(r["abstained"] for r in abs_exp), len(abs_exp)),
@@ -222,7 +241,8 @@ def metrics(rows):
     }
     out["grounded_accuracy_by_category"] = {
         c: ratio(sum(r in grounded for r in ans_exp if r["category"] == c),
-                 sum(r["category"] == c for r in ans_exp)) for c in ("normal", "ambiguous")}
+                 sum(r["category"] == c for r in ans_exp))
+        for c in sorted({r["category"] for r in ans_exp})}
     return out
 
 
@@ -287,7 +307,7 @@ def main():
 
     if args.check_frozen:
         check_frozen(args.queries)
-    queries = json.loads(args.queries.read_text(encoding="utf-8"))
+    queries = [normalize_query(q) for q in json.loads(args.queries.read_text(encoding="utf-8"))]
     ids = [q["id"] for q in queries]
     assert len(ids) == len(set(ids)), "duplicate query IDs"
 
