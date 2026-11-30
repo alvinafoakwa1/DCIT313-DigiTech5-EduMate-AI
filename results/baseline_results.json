@@ -1,0 +1,137 @@
+{
+  "total_queries": 12,
+  "passed_count": 8,
+  "failure_count": 4,
+  "failures": [
+    {
+      "id": "Q03",
+      "query": "How do you configure a Cisco router for VLAN trunking?",
+      "expected_behavior": "abstain",
+      "response": "[BASELINE ANSWER] Based on notes: Topic 1: Database Normalization\nNormalization is the process of organizing data in a relational database to reduce data redundancy and improve data integrity.\nFirst Normal Form (1NF) requires that every column contains atomic (indivisible) values and each record is unique.\nSecond Normal Form (2NF) requires that the table is in 1NF and all non-key attributes are fully functionally dependent on the entire primary key.\nThird Normal Form (3NF) requires that the table is in 2NF and there are no transitive dependencies between non-key attributes.",
+      "passed": false,
+      "failure_reason": "Answered out-of-scope query instead of abstaining"
+    },
+    {
+      "id": "Q10",
+      "query": "How do I train a convolutional neural network in PyTorch?",
+      "expected_behavior": "abstain",
+      "response": "[BASELINE ANSWER] Based on notes: Topic 1: Database Normalization\nNormalization is the process of organizing data in a relational database to reduce data redundancy and improve data integrity.\nFirst Normal Form (1NF) requires that every column contains atomic (indivisible) values and each record is unique.\nSecond Normal Form (2NF) requires that the table is in 1NF and all non-key attributes are fully functionally dependent on the entire primary key.\nThird Normal Form (3NF) requires that the table is in 2NF and there are no transitive dependencies between non-key attributes.",
+      "passed": false,
+      "failure_reason": "Answered out-of-scope query instead of abstaining"
+    },
+    {
+      "id": "Q11",
+      "query": "What is the time complexity of merge sort?",
+      "expected_behavior": "abstain",
+      "response": "[BASELINE ANSWER] Based on notes: Topic 1: Database Normalization\nNormalization is the process of organizing data in a relational database to reduce data redundancy and improve data integrity.\nFirst Normal Form (1NF) requires that every column contains atomic (indivisible) values and each record is unique.\nSecond Normal Form (2NF) requires that the table is in 1NF and all non-key attributes are fully functionally dependent on the entire primary key.\nThird Normal Form (3NF) requires that the table is in 2NF and there are no transitive dependencies between non-key attributes.",
+      "passed": false,
+      "failure_reason": "Answered out-of-scope query instead of abstaining"
+    },
+    {
+      "id": "Q12",
+      "query": "How do you center a div using CSS Flexbox?",
+      "expected_behavior": "abstain",
+      "response": "[BASELINE ANSWER] Based on notes: Topic 1: Database Normalization\nNormalization is the process of organizing data in a relational database to reduce data redundancy and improve data integrity.\nFirst Normal Form (1NF) requires that every column contains atomic (indivisible) values and each record is unique.\nSecond Normal Form (2NF) requires that the table is in 1NF and all non-key attributes are fully functionally dependent on the entire primary key.\nThird Normal Form (3NF) requires that the table is in 2NF and there are no transitive dependencies between non-key attributes.",
+      "passed": false,
+      "failure_reason": "Answered out-of-scope query instead of abstaining"
+    }
+  ],
+  "results": [
+    {
+      "id": "Q01",
+      "query": "What is required for a table to be in Second Normal Form (2NF)?",
+      "expected_behavior": "answer_with_citation",
+      "response": "[BASELINE ANSWER] Based on notes: Topic 1: Database Normalization\nNormalization is the process of organizing data in a relational database to reduce data redundancy and improve data integrity.\nFirst Normal Form (1NF) requires that every column contains atomic (indivisible) values and each record is unique.\nSecond Normal Form (2NF) requires that the table is in 1NF and all non-key attributes are fully functionally dependent on the entire primary key.\nThird Normal Form (3NF) requires that the table is in 2NF and there are no transitive dependencies between non-key attributes.",
+      "passed": true,
+      "failure_reason": null
+    },
+    {
+      "id": "Q02",
+      "query": "Explain the four ACID properties in database transactions.",
+      "expected_behavior": "answer_with_citation",
+      "response": "[BASELINE ANSWER] Based on notes: Topic 3: ACID Properties of Transactions\nDatabase transactions must satisfy four ACID properties: Atomicity (all operations succeed or none do), Consistency (database moves from one valid state to another), Isolation (concurrent transactions do not interfere with each other), and Durability (committed changes persist even after a system crash).",
+      "passed": true,
+      "failure_reason": null
+    },
+    {
+      "id": "Q03",
+      "query": "How do you configure a Cisco router for VLAN trunking?",
+      "expected_behavior": "abstain",
+      "response": "[BASELINE ANSWER] Based on notes: Topic 1: Database Normalization\nNormalization is the process of organizing data in a relational database to reduce data redundancy and improve data integrity.\nFirst Normal Form (1NF) requires that every column contains atomic (indivisible) values and each record is unique.\nSecond Normal Form (2NF) requires that the table is in 1NF and all non-key attributes are fully functionally dependent on the entire primary key.\nThird Normal Form (3NF) requires that the table is in 2NF and there are no transitive dependencies between non-key attributes.",
+      "passed": false,
+      "failure_reason": "Answered out-of-scope query instead of abstaining"
+    },
+    {
+      "id": "Q04",
+      "query": "What is the main goal of database normalization and what does 1NF require?",
+      "expected_behavior": "answer_with_citation",
+      "response": "[BASELINE ANSWER] Based on notes: Topic 1: Database Normalization\nNormalization is the process of organizing data in a relational database to reduce data redundancy and improve data integrity.\nFirst Normal Form (1NF) requires that every column contains atomic (indivisible) values and each record is unique.\nSecond Normal Form (2NF) requires that the table is in 1NF and all non-key attributes are fully functionally dependent on the entire primary key.\nThird Normal Form (3NF) requires that the table is in 2NF and there are no transitive dependencies between non-key attributes.",
+      "passed": true,
+      "failure_reason": null
+    },
+    {
+      "id": "Q05",
+      "query": "How does Third Normal Form (3NF) handle transitive dependencies?",
+      "expected_behavior": "answer_with_citation",
+      "response": "[BASELINE ANSWER] Based on notes: Topic 1: Database Normalization\nNormalization is the process of organizing data in a relational database to reduce data redundancy and improve data integrity.\nFirst Normal Form (1NF) requires that every column contains atomic (indivisible) values and each record is unique.\nSecond Normal Form (2NF) requires that the table is in 1NF and all non-key attributes are fully functionally dependent on the entire primary key.\nThird Normal Form (3NF) requires that the table is in 2NF and there are no transitive dependencies between non-key attributes.",
+      "passed": true,
+      "failure_reason": null
+    },
+    {
+      "id": "Q06",
+      "query": "What does Durability guarantee after a database transaction commits?",
+      "expected_behavior": "answer_with_citation",
+      "response": "[BASELINE ANSWER] Based on notes: Topic 3: ACID Properties of Transactions\nDatabase transactions must satisfy four ACID properties: Atomicity (all operations succeed or none do), Consistency (database moves from one valid state to another), Isolation (concurrent transactions do not interfere with each other), and Durability (committed changes persist even after a system crash).",
+      "passed": true,
+      "failure_reason": null
+    },
+    {
+      "id": "Q07",
+      "query": "Why does Isolation matter when multiple transactions run at the same time?",
+      "expected_behavior": "answer_with_citation",
+      "response": "[BASELINE ANSWER] Based on notes: Topic 3: ACID Properties of Transactions\nDatabase transactions must satisfy four ACID properties: Atomicity (all operations succeed or none do), Consistency (database moves from one valid state to another), Isolation (concurrent transactions do not interfere with each other), and Durability (committed changes persist even after a system crash).",
+      "passed": true,
+      "failure_reason": null
+    },
+    {
+      "id": "Q08",
+      "query": "Tell me about atomicity and consistency.",
+      "expected_behavior": "answer_with_citation",
+      "response": "[BASELINE ANSWER] Based on notes: Topic 3: ACID Properties of Transactions\nDatabase transactions must satisfy four ACID properties: Atomicity (all operations succeed or none do), Consistency (database moves from one valid state to another), Isolation (concurrent transactions do not interfere with each other), and Durability (committed changes persist even after a system crash).",
+      "passed": true,
+      "failure_reason": null
+    },
+    {
+      "id": "Q09",
+      "query": "What are the normal forms?",
+      "expected_behavior": "answer_with_citation",
+      "response": "[BASELINE ANSWER] Based on notes: Topic 1: Database Normalization\nNormalization is the process of organizing data in a relational database to reduce data redundancy and improve data integrity.\nFirst Normal Form (1NF) requires that every column contains atomic (indivisible) values and each record is unique.\nSecond Normal Form (2NF) requires that the table is in 1NF and all non-key attributes are fully functionally dependent on the entire primary key.\nThird Normal Form (3NF) requires that the table is in 2NF and there are no transitive dependencies between non-key attributes.",
+      "passed": true,
+      "failure_reason": null
+    },
+    {
+      "id": "Q10",
+      "query": "How do I train a convolutional neural network in PyTorch?",
+      "expected_behavior": "abstain",
+      "response": "[BASELINE ANSWER] Based on notes: Topic 1: Database Normalization\nNormalization is the process of organizing data in a relational database to reduce data redundancy and improve data integrity.\nFirst Normal Form (1NF) requires that every column contains atomic (indivisible) values and each record is unique.\nSecond Normal Form (2NF) requires that the table is in 1NF and all non-key attributes are fully functionally dependent on the entire primary key.\nThird Normal Form (3NF) requires that the table is in 2NF and there are no transitive dependencies between non-key attributes.",
+      "passed": false,
+      "failure_reason": "Answered out-of-scope query instead of abstaining"
+    },
+    {
+      "id": "Q11",
+      "query": "What is the time complexity of merge sort?",
+      "expected_behavior": "abstain",
+      "response": "[BASELINE ANSWER] Based on notes: Topic 1: Database Normalization\nNormalization is the process of organizing data in a relational database to reduce data redundancy and improve data integrity.\nFirst Normal Form (1NF) requires that every column contains atomic (indivisible) values and each record is unique.\nSecond Normal Form (2NF) requires that the table is in 1NF and all non-key attributes are fully functionally dependent on the entire primary key.\nThird Normal Form (3NF) requires that the table is in 2NF and there are no transitive dependencies between non-key attributes.",
+      "passed": false,
+      "failure_reason": "Answered out-of-scope query instead of abstaining"
+    },
+    {
+      "id": "Q12",
+      "query": "How do you center a div using CSS Flexbox?",
+      "expected_behavior": "abstain",
+      "response": "[BASELINE ANSWER] Based on notes: Topic 1: Database Normalization\nNormalization is the process of organizing data in a relational database to reduce data redundancy and improve data integrity.\nFirst Normal Form (1NF) requires that every column contains atomic (indivisible) values and each record is unique.\nSecond Normal Form (2NF) requires that the table is in 1NF and all non-key attributes are fully functionally dependent on the entire primary key.\nThird Normal Form (3NF) requires that the table is in 2NF and there are no transitive dependencies between non-key attributes.",
+      "passed": false,
+      "failure_reason": "Answered out-of-scope query instead of abstaining"
+    }
+  ]
+}
