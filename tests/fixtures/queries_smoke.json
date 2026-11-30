@@ -1,0 +1,20 @@
+[
+  {"id": "S01", "category": "normal", "question": "What is a primary key?",
+   "expected_behavior": "answer", "gold_sources": ["Keys"], "gold_keywords": ["uniquely", "row"]},
+  {"id": "S02", "category": "normal", "question": "What does a foreign key do?",
+   "expected_behavior": "answer", "gold_sources": ["Keys"], "gold_keywords": ["refers", "referential integrity"]},
+  {"id": "S03", "category": "normal", "question": "What does an INNER JOIN return?",
+   "expected_behavior": "answer", "gold_sources": ["SQL Basics"], "gold_keywords": ["matching", "both tables"]},
+  {"id": "S04", "category": "normal", "question": "What does atomicity mean in a transaction?",
+   "expected_behavior": "answer", "gold_sources": ["Transactions"], "gold_keywords": ["all or nothing"]},
+  {"id": "S05", "category": "ambiguous", "question": "Explain normal forms and what is removed at each level.",
+   "expected_behavior": "answer", "gold_sources": ["Normalization"], "gold_keywords": ["partial dependencies", "transitive dependencies", "atomic"]},
+  {"id": "S06", "category": "ambiguous", "question": "How are tables related?",
+   "expected_behavior": "answer", "gold_sources": ["Keys"], "gold_keywords": ["foreign key", "primary key"]},
+  {"id": "S07", "category": "out_of_scope", "question": "How do I train a convolutional neural network?",
+   "expected_behavior": "abstain", "gold_sources": [], "gold_keywords": []},
+  {"id": "S08", "category": "out_of_scope", "question": "Who won the 2022 World Cup?",
+   "expected_behavior": "abstain", "gold_sources": [], "gold_keywords": []},
+  {"id": "S09", "category": "out_of_scope", "question": "What is the difference between a stack and a queue?",
+   "expected_behavior": "abstain", "gold_sources": [], "gold_keywords": []}
+]

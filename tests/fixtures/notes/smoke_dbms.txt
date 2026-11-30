@@ -1,0 +1,27 @@
+SMOKE-TEST NOTES (written for testing the script only; not the project corpus)
+
+Keys
+
+A primary key is a column or set of columns that uniquely identifies each row in a table. A primary key value can never be NULL and can never repeat.
+
+A foreign key is a column in one table that refers to the primary key of another table. It enforces referential integrity between the two tables.
+
+Normalization
+
+Normalization is the process of organising tables to reduce redundancy and avoid update anomalies. Data is split into smaller related tables.
+
+First normal form requires that every column holds atomic values and there are no repeating groups. Second normal form additionally removes partial dependencies on part of a composite key.
+
+Third normal form removes transitive dependencies, so non-key columns depend only on the key.
+
+SQL Basics
+
+The SELECT statement retrieves rows from a table. The WHERE clause filters rows before they are returned.
+
+A JOIN combines rows from two tables using a related column. An INNER JOIN returns only rows that have matching values in both tables.
+
+Transactions
+
+A transaction is a group of SQL statements that is executed as a single unit. Either all statements succeed or none of them take effect.
+
+ACID stands for atomicity, consistency, isolation and durability. Atomicity means a transaction is all or nothing. Durability means committed data survives a system failure.
