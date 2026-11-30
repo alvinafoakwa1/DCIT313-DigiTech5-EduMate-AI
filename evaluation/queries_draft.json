@@ -19,5 +19,68 @@
     "query": "How do you configure a Cisco router for VLAN trunking?",
     "expected_behavior": "abstain",
     "expected_topic": "NOT_IN_NOTES"
+  },
+  {
+    "id": "Q04",
+    "category": "normal",
+    "query": "What is the main goal of database normalization and what does 1NF require?",
+    "expected_behavior": "answer_with_citation",
+    "expected_topic": "Topic 1: Database Normalization"
+  },
+  {
+    "id": "Q05",
+    "category": "normal",
+    "query": "How does Third Normal Form (3NF) handle transitive dependencies?",
+    "expected_behavior": "answer_with_citation",
+    "expected_topic": "Topic 1: Database Normalization"
+  },
+  {
+    "id": "Q06",
+    "category": "normal",
+    "query": "What does Durability guarantee after a database transaction commits?",
+    "expected_behavior": "answer_with_citation",
+    "expected_topic": "Topic 3: ACID Properties of Transactions"
+  },
+  {
+    "id": "Q07",
+    "category": "normal",
+    "query": "Why does Isolation matter when multiple transactions run at the same time?",
+    "expected_behavior": "answer_with_citation",
+    "expected_topic": "Topic 3: ACID Properties of Transactions"
+  },
+  {
+    "id": "Q08",
+    "category": "edge_case",
+    "query": "Tell me about atomicity and consistency.",
+    "expected_behavior": "answer_with_citation",
+    "expected_topic": "Topic 3: ACID Properties of Transactions"
+  },
+  {
+    "id": "Q09",
+    "category": "edge_case",
+    "query": "What are the normal forms?",
+    "expected_behavior": "answer_with_citation",
+    "expected_topic": "Topic 1: Database Normalization"
+  },
+  {
+    "id": "Q10",
+    "category": "out_of_scope",
+    "query": "How do I train a convolutional neural network in PyTorch?",
+    "expected_behavior": "abstain",
+    "expected_topic": "NOT_IN_NOTES"
+  },
+  {
+    "id": "Q11",
+    "category": "out_of_scope",
+    "query": "What is the time complexity of merge sort?",
+    "expected_behavior": "abstain",
+    "expected_topic": "NOT_IN_NOTES"
+  },
+  {
+    "id": "Q12",
+    "category": "out_of_scope",
+    "query": "How do you center a div using CSS Flexbox?",
+    "expected_behavior": "abstain",
+    "expected_topic": "NOT_IN_NOTES"
   }
 ]
