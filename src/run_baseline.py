@@ -22,7 +22,7 @@ def baseline_answer(query: str, chunks: list[str]) -> str:
 def main() -> None:
     repo_root = Path(__file__).resolve().parent.parent
     notes_path = repo_root / "data" / "sample_db_notes.txt"
-    queries_path = repo_root / "evaluation" / "queries_draft.json"
+    queries_path = repo_root / "evaluation" / "queries.json"
     results_dir = repo_root / "results"
     results_dir.mkdir(parents=True, exist_ok=True)
 
